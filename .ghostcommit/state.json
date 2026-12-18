@@ -1,11 +1,10 @@
 {
-  "completed": 7,
-  "day": "2026-12-17",
-  "published_today": 2,
-  "last_prepared_commit": "407ca9ded8b38e020b7bf9692b39f241edc2a0da",
+  "completed": 8,
+  "day": "2026-12-18",
+  "published_today": 1,
+  "last_prepared_commit": "9dfb1a3b1aecbb025e9913cdc88763f8c0e0c303",
   "daily_target": 3,
   "scheduled_hours": [
-    15,
     21
   ]
 }
